@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Vault Workflow"
+  short_description: "Turn vault notes into reviewed blog posts"
+  default_prompt: "Use $blog to adapt selected myVault notes into blogVault drafts, update the index, validate links, and publish only after review."
